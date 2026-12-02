@@ -18,4 +18,4 @@ El script se puede ejecutar más de una vez: al principio borra las tablas si ya
 - **Restricciones:** `PRIMARY KEY` en las tres tablas, `email` único y no nulo, `FOREIGN KEY` en `ventas`, y `CHECK` para edad del cliente (≥ 18), precio (> 0), stock (≥ 0), cantidad vendida (> 0) y precio unitario (> 0).
 - **Carga inicial:** al menos 5 registros por tabla, dentro de `BEGIN ... COMMIT`.
 - **Mantenimiento:** un `UPDATE` que sube 10% los precios de la categoría *Electrónica* y un `DELETE` que elimina una venta de prueba, ambos con `WHERE` y un `SELECT` previo de verificación.
-- **Verificación final:** conteo de registros por tabla (esperado: clientes 5, productos 6, ventas 5).
+- **Verificación final:** conteo de registros por tabla (esperado: clientes 30, productos 40, ventas 79).
